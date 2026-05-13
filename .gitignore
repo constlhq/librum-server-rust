@@ -1,0 +1,9 @@
+/target/
+/app
+librum_storage/
+.env
+certs/
+*.pem
+*.key
+*.crt
+*.pfx
